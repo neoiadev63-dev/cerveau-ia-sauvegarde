@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Notice de confidentialité du bouton de sauvegarde Cerveau IA pour Obsidian.">
+  <title>Confidentialité — Cerveau IA</title>
+  <style>
+:root { color-scheme: dark; --bg:#101820; --panel:#1b2935; --text:#f4f7fa; --muted:#c0ccd5; --link:#9fe0ff; --line:#536775; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:1rem/1.65 system-ui,-apple-system,"Segoe UI",sans-serif; }
+.skip { position:absolute; left:-9999px; top:auto; }
+.skip:focus { left:1rem; top:1rem; z-index:2; background:var(--panel); padding:.75rem; }
+header, main, footer { max-width:52rem; margin-inline:auto; padding:1.25rem; }
+header { padding-top:2rem; }
+nav { display:flex; flex-wrap:wrap; gap:.75rem 1.25rem; padding:.75rem 0 1.25rem; border-bottom:1px solid var(--line); }
+a { color:var(--link); text-underline-offset:.18em; }
+a:focus-visible { outline:3px solid #fff; outline-offset:3px; }
+main { padding-top:1.5rem; }
+section { margin:1.5rem 0; padding:1.25rem; border:1px solid var(--line); border-radius:.75rem; background:var(--panel); }
+h1 { font-size:clamp(1.8rem,5vw,2.5rem); line-height:1.15; }
+h2 { font-size:1.3rem; line-height:1.25; }
+.small { color:var(--muted); font-size:.95rem; }
+footer { border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header>
+  <nav aria-label="Navigation principale">
+    <a href="index.html">Accueil</a>
+    <a href="confidentialite.html">Confidentialité</a>
+    <a href="conditions.html">Conditions d’utilisation</a>
+  </nav>
+</header>
+<main id="contenu">
+  <p class="small">Cerveau IA · Google Drive</p>
+  <h1>Notice de confidentialité</h1>
+  <p>Cette notice décrit le bouton « Sauvegarder mon cerveau » de l’application de bureau Cerveau IA pour Obsidian.</p>
+
+  <section aria-labelledby="donnees">
+    <h2 id="donnees">Données utilisées</h2>
+    <p>Quand vous confirmez une sauvegarde, le bouton lit les fichiers du coffre Obsidian sélectionné, prépare un ZIP local et l’envoie au Google Drive du compte que vous choisissez. L’archive peut contenir des notes, projets, pièces jointes, réglages et autres fichiers du coffre.</p>
+    <p>Le module exclut automatiquement le fichier de configuration du module de dictée, les réglages de quota, l’historique de saisie Claudian et les copies du coffre antérieures à une mise à jour. Les autres fichiers lisibles sont inclus, sauf exclusions choisies par vous. Les fichiers illisibles ou les liens vers l’extérieur du coffre ne sont pas inclus.</p>
+    <p>L’application utilise la portée Google Drive <code>drive.file</code> pour créer et gérer les fichiers de sauvegarde qu’elle produit. Elle ne demande pas l’accès général à votre Drive. Les opérations du bouton portent sur ses dossiers et fichiers de sauvegarde, et sur les fichiers que vous lui ouvrez ou partagez explicitement le cas échéant.</p>
+  </section>
+
+  <section aria-labelledby="traitement">
+    <h2 id="traitement">Traitement et stockage</h2>
+    <p>Le ZIP est préparé sur votre ordinateur et transféré par rclone vers Google Drive. Le jeton d’autorisation est géré localement par rclone. Il n’est pas placé dans le ZIP de sauvegarde. L’application ne possède pas de dépôt où elle conserve une seconde copie de votre archive.</p>
+    <p>Le bouton vérifie le ZIP local et compare la taille et l’empreinte du fichier dans Drive. Il ne supprime pas les anciennes sauvegardes par défaut. Si vous activez le réglage facultatif de conservation, l’application peut supprimer les anciennes sauvegardes qu’elle a créées selon ce réglage.</p>
+    <p>Les règles de partage de Google Drive s’appliquent aux fichiers déposés. Si vous partagez le dossier de sauvegarde, les personnes autorisées par ce partage peuvent aussi accéder aux ZIP.</p>
+  </section>
+
+  <section aria-labelledby="choix">
+    <h2 id="choix">Vos choix</h2>
+    <ul>
+      <li>Vous choisissez le compte Google et confirmez chaque sauvegarde dans Obsidian.</li>
+      <li>Vous pouvez supprimer les ZIP depuis Drive.</li>
+      <li>Pour arrêter l’accès de l’application, ouvrez la gestion des connexions aux applications tierces de votre compte Google, choisissez Cerveau IA et retirez son accès. Cela ne supprime pas les ZIP déjà enregistrés. Supprimez-les séparément dans Drive si vous le souhaitez.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="mesure">
+    <h2 id="mesure">Mesure d’audience</h2>
+    <p>Ces pages statiques n’utilisent ni formulaire, ni cookie, ni script d’analyse ou de suivi, ni ressource hébergée par un tiers. Le bouton de sauvegarde n’envoie pas de rapport d’utilisation ou de mesure d’audience.</p>
+  </section>
+
+  <p>Pour toute question, utilisez l’adresse d’assistance affichée dans l’écran de consentement Google. Revenez à l’<a href="index.html">accueil</a> ou lisez les <a href="conditions.html">conditions d’utilisation</a>.</p>
+</main>
+<footer><p>Application de bureau Cerveau IA · Mise à jour le 30 novembre 2026.</p><p>Pour obtenir de l’aide, utilisez l’adresse d’assistance affichée sur l’écran de consentement Google.</p></footer>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conditions d’utilisation du bouton de sauvegarde Cerveau IA pour Obsidian.">
+  <title>Conditions d’utilisation — Cerveau IA</title>
+  <style>
+:root { color-scheme: dark; --bg:#101820; --panel:#1b2935; --text:#f4f7fa; --muted:#c0ccd5; --link:#9fe0ff; --line:#536775; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:1rem/1.65 system-ui,-apple-system,"Segoe UI",sans-serif; }
+.skip { position:absolute; left:-9999px; top:auto; }
+.skip:focus { left:1rem; top:1rem; z-index:2; background:var(--panel); padding:.75rem; }
+header, main, footer { max-width:52rem; margin-inline:auto; padding:1.25rem; }
+header { padding-top:2rem; }
+nav { display:flex; flex-wrap:wrap; gap:.75rem 1.25rem; padding:.75rem 0 1.25rem; border-bottom:1px solid var(--line); }
+a { color:var(--link); text-underline-offset:.18em; }
+a:focus-visible { outline:3px solid #fff; outline-offset:3px; }
+main { padding-top:1.5rem; }
+section { margin:1.5rem 0; padding:1.25rem; border:1px solid var(--line); border-radius:.75rem; background:var(--panel); }
+h1 { font-size:clamp(1.8rem,5vw,2.5rem); line-height:1.15; }
+h2 { font-size:1.3rem; line-height:1.25; }
+.small { color:var(--muted); font-size:.95rem; }
+footer { border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header>
+  <nav aria-label="Navigation principale">
+    <a href="index.html">Accueil</a>
+    <a href="confidentialite.html">Confidentialité</a>
+    <a href="conditions.html">Conditions d’utilisation</a>
+  </nav>
+</header>
+<main id="contenu">
+  <p class="small">Cerveau IA · Obsidian et Google Drive</p>
+  <h1>Conditions d’utilisation</h1>
+  <p>Ces conditions décrivent l’utilisation du bouton « Sauvegarder mon cerveau » de l’application de bureau Cerveau IA avec Obsidian.</p>
+
+  <section aria-labelledby="fonctionnement">
+    <h2 id="fonctionnement">Fonctionnement</h2>
+    <ol>
+      <li>Vous choisissez le compte Google et autorisez Cerveau IA à utiliser la portée <code>drive.file</code>.</li>
+      <li>Dans Obsidian, vous lancez le bouton de sauvegarde et vérifiez les informations affichées avant de confirmer.</li>
+      <li>L’application prépare un ZIP du coffre sur votre ordinateur et l’envoie avec rclone vers son dossier de sauvegarde dans votre Drive.</li>
+    </ol>
+    <p>La portée <code>drive.file</code> permet à l’application de créer et gérer les fichiers qu’elle crée, ainsi que ceux que vous lui ouvrez ou partagez explicitement. Elle ne lui donne pas accès à tous les fichiers du Drive.</p>
+  </section>
+
+  <section aria-labelledby="responsabilite">
+    <h2 id="responsabilite">Votre contrôle</h2>
+    <p>Vous êtes responsable du contenu de votre coffre et du compte Drive choisi. Le ZIP peut contenir des informations personnelles présentes dans le coffre. Vérifiez-le avant de confirmer. Les règles de partage du dossier Drive s’appliquent à l’archive.</p>
+    <p>Les anciennes sauvegardes ne sont pas supprimées automatiquement par défaut. Si vous activez le réglage facultatif de conservation, l’application peut supprimer les copies plus anciennes selon votre choix. Vous pouvez aussi supprimer un ZIP directement dans Drive.</p>
+    <p>Vous pouvez retirer l’accès de Cerveau IA depuis les connexions aux applications tierces de votre compte Google. La révocation n’efface pas les archives déjà enregistrées.</p>
+  </section>
+
+  <section aria-labelledby="modifs">
+    <h2 id="modifs">Aide et changements</h2>
+    <p>Pour toute question sur l’application, utilisez l’adresse d’assistance affichée dans l’écran de consentement Google. Ces pages indiquent le fonctionnement prévu au 30 novembre 2026.</p>
+  </section>
+
+  <p>Lisez aussi la <a href="confidentialite.html">notice de confidentialité</a> ou revenez à l’<a href="index.html">accueil</a>.</p>
+</main>
+<footer><p>Application de bureau Cerveau IA · Mise à jour le 30 novembre 2026.</p><p>Pour obtenir de l’aide, utilisez l’adresse d’assistance affichée sur l’écran de consentement Google.</p></footer>
+</body>
+</html>
